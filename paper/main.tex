@@ -3505,8 +3505,14 @@ Department of Mathematics at the University of Michigan.
 \section{Build and reproducibility}\label{app:build}
 
 The \PM{} library is implemented in Lean~4 against Mathlib. The
-full source is publicly available at the project repository (URL
-to be added with the Zenodo deposit).
+full source --- the Lean library, the LaTeX paper, the compiled
+PDF, and the Python reproducibility script --- is publicly
+available at:
+\begin{center}
+\url{https://github.com/strelzoff-personal/three-rings-i}
+\end{center}
+A persistent DOI is minted by Zenodo for each tagged release; see
+the GitHub release page for the current DOI badge.
 
 \subsection*{Versions}
 
@@ -3520,10 +3526,10 @@ to be added with the Zenodo deposit).
 \subsection*{Reproducing the build}
 
 \begin{verbatim}
-git clone <repository>
-cd 2027_2_lean_complex
-lake exe cache get   # download Mathlib build cache
-lake build           # build PrivacyMahler library
+git clone https://github.com/strelzoff-personal/three-rings-i.git
+cd three-rings-i
+lake exe cache get        # download Mathlib build cache
+lake build PrivacyMahler  # build the library
 \end{verbatim}
 
 \subsection*{Verifying axiom count}

@@ -1,6 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite both the paper and the software."
 title: "Three Rings I — Privacy Composition via Mahler, Jensen, and Szegő (Lean 4)"
+url: "https://github.com/strelzoff-personal/three-rings-i"
+repository-code: "https://github.com/strelzoff-personal/three-rings-i"
 abstract: >-
   Lean 4 + Mathlib formalization of a complex-analytic framework for
   privacy composition in protocols whose distinguishing-advantage

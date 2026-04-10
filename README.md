@@ -1,5 +1,10 @@
 # Three Rings I — Privacy Composition via Mahler, Jensen, and Szegő (Lean 4)
 
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://www.apache.org/licenses/LICENSE-2.0)
+<!-- Zenodo DOI badge will be added after the first tagged release -->
+
+**Repository:** <https://github.com/strelzoff-personal/three-rings-i>
+
 Companion code for the paper
 
 > A. Strelzoff and B. Strelzoff,
@@ -41,7 +46,9 @@ the Lean toolchain. The exact toolchain is pinned in `lean-toolchain`
 # Install elan if you don't have it:
 curl https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -sSf | sh
 
-# From the repository root:
+# Clone and build:
+git clone https://github.com/strelzoff-personal/three-rings-i.git
+cd three-rings-i
 lake exe cache get        # downloads the precompiled Mathlib cache
 lake build PrivacyMahler  # builds the entire library (~35s once cached)
 ```
