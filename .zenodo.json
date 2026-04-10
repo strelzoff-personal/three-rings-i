@@ -1,0 +1,42 @@
+{
+  "title": "Three Rings I — Privacy Composition via Mahler, Jensen, and Szegő (Lean 4)",
+  "description": "<p>Lean 4 + Mathlib formalization of a complex-analytic framework for privacy composition in protocols whose distinguishing-advantage sequence obeys a self-similar Mahler-type recurrence. Approximately 110 theorems across 26 files, with 0 <code>sorry</code> and exactly 3 axioms encoding classical results from Mahler-function theory, ergodic theory of the doubling map, and Szegő H² boundary-trace theory. Includes the LaTeX source of the companion paper, the compiled PDF, and a Python reproducibility script.</p>",
+  "creators": [
+    {
+      "name": "Strelzoff, Andrew",
+      "affiliation": "Charles River Analytics — a GRVTY company",
+      "orcid": ""
+    },
+    {
+      "name": "Strelzoff, Benjamin",
+      "affiliation": "University of Michigan",
+      "orcid": ""
+    }
+  ],
+  "upload_type": "software",
+  "license": "Apache-2.0",
+  "access_right": "open",
+  "keywords": [
+    "Lean 4",
+    "Mathlib",
+    "formalized mathematics",
+    "differential privacy",
+    "Mahler functions",
+    "Jensen formula",
+    "Szegő condition",
+    "Hardy spaces",
+    "composition theorems",
+    "complex analysis"
+  ],
+  "communities": [
+    {"identifier": "lean"}
+  ],
+  "related_identifiers": [
+    {
+      "relation": "isSupplementTo",
+      "identifier": "10.5281/zenodo.PLACEHOLDER",
+      "resource_type": "publication-article"
+    }
+  ],
+  "notes": "Companion code for the paper 'Three Rings I: A Non-Combinatorial Approach to Privacy Evaluation via Mahler, Jensen, and Szegő Conditions, Formalized in Lean 4' (2026). Submitted to Annals of Formalized Mathematics."
+}
